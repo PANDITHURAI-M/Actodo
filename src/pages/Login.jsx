@@ -17,7 +17,7 @@ function Login(props){
     const handleClickLogin =()=>{
       let userFound = false;
       users.forEach((item)=>{
-        if(item.uName.toLowerCase() == userName.toLowerCase() && item.pword.toLowerCase() == password){
+        if(item.uName.toLowerCase() === userName.toLowerCase() && item.pword.toLowerCase() === password){
           console.log('Login succes')
           userFound = true;
           navigate("/landing",{
@@ -27,7 +27,7 @@ function Login(props){
       })
       if(!userFound){
         console.log("user not found");
-
+        setValidUser(false);
       }
     }
     return( <div className="bg-black p-10">

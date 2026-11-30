@@ -1,4 +1,3 @@
-import { useState } from "react";
 
 function ToDoItem(props) {
   const activityArray = props.array;
@@ -7,7 +6,7 @@ function ToDoItem(props) {
   const handleDelete = (deleteId) => {
     console.log(activityArray);
     const updatedArray = activityArray.filter((item) => {
-      return item.id != deleteId;
+      return item.id !== deleteId;
     });
     setActivityArray(updatedArray);
   };
